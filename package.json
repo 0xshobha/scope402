@@ -12,9 +12,9 @@
   "scripts": {
     "check:402": "corepack pnpm --filter @scope402/api check:402",
     "check:blocky": "corepack pnpm --filter @scope402/api check:blocky",
-    "dev": "node init && corepack pnpm --filter @scope402/api dev",
-    "build": "node init && corepack pnpm -r build",
-    "start": "node init && corepack pnpm --filter @scope402/api start",
+    "dev": "corepack pnpm --filter @scope402/api dev",
+    "build": "corepack pnpm -r build",
+    "start": "corepack pnpm --filter @scope402/api start",
     "typecheck": "corepack pnpm -r typecheck",
     "test": "corepack pnpm -r test && bash scripts/run-api-integration-tests.sh"
   }
